@@ -114,3 +114,7 @@ def test_end_to_end_training_smoke(tmp_path: Path) -> None:
     run_training("2025-01", data_dir=tmp_path, zones_file=zones_file, artifacts_dir=artifacts_dir)
     assert (artifacts_dir / "model_bundle.pkl").exists()
     assert (artifacts_dir / "metrics.json").exists()
+
+
+def test_deliberate_failure() -> None:
+    assert 1 == 2
